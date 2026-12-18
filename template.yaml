@@ -8,7 +8,7 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: warning
-ipv6: false
+ipv6: true
 
 # 延迟显示更接近真实（去掉握手/首包差异）、并发建连、进程匹配
 unified-delay: true
@@ -42,7 +42,7 @@ tun:
 dns:
   enable: true
   listen: 0.0.0.0:1053
-  ipv6: false
+  ipv6: true
   cache-algorithm: arc
   prefer-h3: false
   use-hosts: true
@@ -50,6 +50,7 @@ dns:
 
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
+  fake-ip-range6: fdfe:dcba:9876::1/64
   fake-ip-filter-mode: blacklist
   fake-ip-filter:
     # 局域网 / 设备发现 / 系统联网检测（下发真实 IP，否则会掉线或弹无网络）
